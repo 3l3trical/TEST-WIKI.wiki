@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home] (https://github.com/thenewboston-developers/thenewboston/wiki)
+* [Home] 
 
 **Getting Started on Windows**
 
